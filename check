@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+export PYTHONDONTWRITEBYTECODE=1
+cd "$(dirname "$0")"
+python3 -B -m unittest discover -s tests -v
+python3 -B -m siwe_message_check --origin https://example.com samples/valid-standard.txt
+python3 -B -m siwe_message_check --json samples/valid-minimal.txt
+python3 -B -m siwe_message_check --origin https://example.com --at 2026-06-01T12:30:00Z samples/valid-with-port.txt
+result=0
+python3 -B -m siwe_message_check samples/failing-phishing.txt || result=$?
+[ "$result" -eq 1 ]
