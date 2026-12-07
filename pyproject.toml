@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "siwe-message-check"
+version = "0.1.0"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = []
+description = "Offline ERC-4361 validator, wallet origin checker, and pure-Python ERC-191 digest CLI."
+keywords = ["ethereum", "siwe", "erc-4361", "eip-55", "erc-191", "security", "cli"]
+[project.scripts]
+siwe-message-check = "siwe_message_check.cli:main"
+[project.urls]
+Homepage = "https://github.com/bde-labs/siwe-message-check"
+Repository = "https://github.com/bde-labs/siwe-message-check"
+Issues = "https://github.com/bde-labs/siwe-message-check/issues"
