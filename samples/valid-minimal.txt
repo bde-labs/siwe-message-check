@@ -1,0 +1,9 @@
+https://example.com wants you to sign in with your Ethereum account:
+0x5aAeb6053F3E94C9b9A09f33669435E7Ef1BeAed
+
+
+URI: https://example.com/login
+Version: 1
+Chain ID: 10
+Nonce: AbCd1234
+Issued At: 2026-06-01T12:00:00Z
